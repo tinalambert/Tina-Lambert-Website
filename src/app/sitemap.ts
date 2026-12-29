@@ -6,5 +6,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: "/about", changeFrequency: "monthly", priority: 0.8 },
     { url: "/journey", changeFrequency: "monthly", priority: 0.8 },
     { url: "/portfolio", changeFrequency: "monthly", priority: 0.7 },
+    { url: "/twin", changeFrequency: "monthly", priority: 0.8 },
   ];
 }

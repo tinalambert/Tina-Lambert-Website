@@ -14,6 +14,14 @@ export const nav = [
   { href: "/about", label: "About" },
   { href: "/journey", label: "Journey" },
   { href: "/portfolio", label: "Portfolio" },
+  { href: "/twin", label: "Twin" },
+] as const;
+
+export const twinPrompts = [
+  "Walk me through your career path.",
+  "What did you do at Nakupuna Companies?",
+  "How did film production prepare you for software?",
+  "What are you looking for in your next role?",
 ] as const;
 
 export const skills = {

@@ -17,3 +17,8 @@ Open [http://localhost:3000](http://localhost:3000).
 - `/about` About
 - `/journey` Career journey
 - `/portfolio` Portfolio, reserved for forthcoming case studies
+- `/twin` Digital Twin chat for career questions
+
+## Digital Twin
+
+The Twin uses OpenRouter with `openai/gpt-oss-120b`. Set `OPENROUTER_API_KEY` in `.env` before running the site.

@@ -125,6 +125,12 @@ body {
   transform: translateY(-1px);
 }
 
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+  transform: none;
+}
+
 .btn.hidden {
   display: none;
 }

@@ -45,6 +45,9 @@ export default function HomePage() {
                 <Link href="/journey" className="btn btn-primary">
                   Career journey
                 </Link>
+                <Link href="/twin" className="btn btn-ghost">
+                  Digital Twin
+                </Link>
                 <Link href="/portfolio" className="btn btn-ghost">
                   Portfolio
                 </Link>
@@ -168,10 +171,24 @@ export default function HomePage() {
         </Link>
       </section>
 
-      <section className="border-t border-line bg-ink-2">
+      <section className="border-t border-line">
         <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-28">
           <SectionHeading
             index="04"
+            label="Digital Twin"
+            title="Ask the career in conversation."
+            copy="The Digital Twin answers questions about the path through operations, film production, immersive training, and software development. It stays with the published record."
+          />
+          <Link href="/twin" className="btn btn-primary mt-10">
+            Open the Digital Twin
+          </Link>
+        </div>
+      </section>
+
+      <section className="border-t border-line bg-ink-2">
+        <div className="mx-auto max-w-7xl px-5 py-20 sm:px-8 sm:py-28">
+          <SectionHeading
+            index="05"
             label="Reputation"
             title="What collaborators say."
           />
